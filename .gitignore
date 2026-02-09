@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# 数据文件
+data/images/
+data/annotations/
+data/train/
+data/test/
+*.tar.gz
+*.zip
+
+# 模型和检查点
+checkpoints/*.pth
+models/*.pth
+*.pth
+
+# 上传的文件
+uploads/*
+!uploads/.gitkeep
+
+# 数据库
+database/*.db
+database/*.db-journal
+
+# 日志
+logs/*.log
+*.log
+
+# 报告文件（可选：如果想提交报告，可以注释掉这些）
+# reports/*.png
+# reports/*.html
+# reports/*.json
+# reports/error_images/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# 临时文件
+*.tmp
+*.bak
+.cache/

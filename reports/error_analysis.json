@@ -1,0 +1,246 @@
+{
+  "confused_pairs": [
+    {
+      "true_class": "Birman",
+      "pred_class": "Ragdoll",
+      "true_idx": 2,
+      "pred_idx": 8,
+      "count": 18
+    },
+    {
+      "true_class": "american_pit_bull_terrier",
+      "pred_class": "staffordshire_bull_terrier",
+      "true_idx": 13,
+      "pred_idx": 34,
+      "count": 18
+    },
+    {
+      "true_class": "Abyssinian",
+      "pred_class": "Bengal",
+      "true_idx": 0,
+      "pred_idx": 1,
+      "count": 16
+    },
+    {
+      "true_class": "Egyptian_Mau",
+      "pred_class": "Bengal",
+      "true_idx": 5,
+      "pred_idx": 1,
+      "count": 15
+    },
+    {
+      "true_class": "staffordshire_bull_terrier",
+      "pred_class": "american_bulldog",
+      "true_idx": 34,
+      "pred_idx": 12,
+      "count": 13
+    }
+  ],
+  "error_samples": [
+    {
+      "pair": {
+        "true_class": "Birman",
+        "pred_class": "Ragdoll",
+        "true_idx": 2,
+        "pred_idx": 8,
+        "count": 18
+      },
+      "errors": [
+        {
+          "image_path": "data/test/Birman/Birman_9.jpg",
+          "true_class": "Birman",
+          "pred_class": "Ragdoll",
+          "confidence": 0.8762955069541931
+        },
+        {
+          "image_path": "data/test/Birman/Birman_59.jpg",
+          "true_class": "Birman",
+          "pred_class": "Ragdoll",
+          "confidence": 0.7996248006820679
+        },
+        {
+          "image_path": "data/test/Birman/Birman_31.jpg",
+          "true_class": "Birman",
+          "pred_class": "Ragdoll",
+          "confidence": 0.7983502745628357
+        },
+        {
+          "image_path": "data/test/Birman/Birman_99.jpg",
+          "true_class": "Birman",
+          "pred_class": "Ragdoll",
+          "confidence": 0.7425854206085205
+        },
+        {
+          "image_path": "data/test/Birman/Birman_1.jpg",
+          "true_class": "Birman",
+          "pred_class": "Ragdoll",
+          "confidence": 0.73858642578125
+        }
+      ]
+    },
+    {
+      "pair": {
+        "true_class": "american_pit_bull_terrier",
+        "pred_class": "staffordshire_bull_terrier",
+        "true_idx": 13,
+        "pred_idx": 34,
+        "count": 18
+      },
+      "errors": [
+        {
+          "image_path": "data/test/american_pit_bull_terrier/american_pit_bull_terrier_89.jpg",
+          "true_class": "american_pit_bull_terrier",
+          "pred_class": "staffordshire_bull_terrier",
+          "confidence": 0.9817042946815491
+        },
+        {
+          "image_path": "data/test/american_pit_bull_terrier/american_pit_bull_terrier_46.jpg",
+          "true_class": "american_pit_bull_terrier",
+          "pred_class": "staffordshire_bull_terrier",
+          "confidence": 0.9422004222869873
+        },
+        {
+          "image_path": "data/test/american_pit_bull_terrier/american_pit_bull_terrier_32.jpg",
+          "true_class": "american_pit_bull_terrier",
+          "pred_class": "staffordshire_bull_terrier",
+          "confidence": 0.7560463547706604
+        },
+        {
+          "image_path": "data/test/american_pit_bull_terrier/american_pit_bull_terrier_4.jpg",
+          "true_class": "american_pit_bull_terrier",
+          "pred_class": "staffordshire_bull_terrier",
+          "confidence": 0.7197006344795227
+        },
+        {
+          "image_path": "data/test/american_pit_bull_terrier/american_pit_bull_terrier_94.jpg",
+          "true_class": "american_pit_bull_terrier",
+          "pred_class": "staffordshire_bull_terrier",
+          "confidence": 0.675408124923706
+        }
+      ]
+    },
+    {
+      "pair": {
+        "true_class": "Abyssinian",
+        "pred_class": "Bengal",
+        "true_idx": 0,
+        "pred_idx": 1,
+        "count": 16
+      },
+      "errors": [
+        {
+          "image_path": "data/test/Abyssinian/Abyssinian_215.jpg",
+          "true_class": "Abyssinian",
+          "pred_class": "Bengal",
+          "confidence": 0.884986400604248
+        },
+        {
+          "image_path": "data/test/Abyssinian/Abyssinian_228.jpg",
+          "true_class": "Abyssinian",
+          "pred_class": "Bengal",
+          "confidence": 0.8773209452629089
+        },
+        {
+          "image_path": "data/test/Abyssinian/Abyssinian_223.jpg",
+          "true_class": "Abyssinian",
+          "pred_class": "Bengal",
+          "confidence": 0.7839169502258301
+        },
+        {
+          "image_path": "data/test/Abyssinian/Abyssinian_5.jpg",
+          "true_class": "Abyssinian",
+          "pred_class": "Bengal",
+          "confidence": 0.758396327495575
+        },
+        {
+          "image_path": "data/test/Abyssinian/Abyssinian_216.jpg",
+          "true_class": "Abyssinian",
+          "pred_class": "Bengal",
+          "confidence": 0.7327888607978821
+        }
+      ]
+    },
+    {
+      "pair": {
+        "true_class": "Egyptian_Mau",
+        "pred_class": "Bengal",
+        "true_idx": 5,
+        "pred_idx": 1,
+        "count": 15
+      },
+      "errors": [
+        {
+          "image_path": "data/test/Egyptian_Mau/Egyptian_Mau_29.jpg",
+          "true_class": "Egyptian_Mau",
+          "pred_class": "Bengal",
+          "confidence": 0.9496049880981445
+        },
+        {
+          "image_path": "data/test/Egyptian_Mau/Egyptian_Mau_214.jpg",
+          "true_class": "Egyptian_Mau",
+          "pred_class": "Bengal",
+          "confidence": 0.9453462958335876
+        },
+        {
+          "image_path": "data/test/Egyptian_Mau/Egyptian_Mau_210.jpg",
+          "true_class": "Egyptian_Mau",
+          "pred_class": "Bengal",
+          "confidence": 0.934724748134613
+        },
+        {
+          "image_path": "data/test/Egyptian_Mau/Egyptian_Mau_84.jpg",
+          "true_class": "Egyptian_Mau",
+          "pred_class": "Bengal",
+          "confidence": 0.8132600784301758
+        },
+        {
+          "image_path": "data/test/Egyptian_Mau/Egyptian_Mau_47.jpg",
+          "true_class": "Egyptian_Mau",
+          "pred_class": "Bengal",
+          "confidence": 0.7537841796875
+        }
+      ]
+    },
+    {
+      "pair": {
+        "true_class": "staffordshire_bull_terrier",
+        "pred_class": "american_bulldog",
+        "true_idx": 34,
+        "pred_idx": 12,
+        "count": 13
+      },
+      "errors": [
+        {
+          "image_path": "data/test/staffordshire_bull_terrier/staffordshire_bull_terrier_86.jpg",
+          "true_class": "staffordshire_bull_terrier",
+          "pred_class": "american_bulldog",
+          "confidence": 0.9810974597930908
+        },
+        {
+          "image_path": "data/test/staffordshire_bull_terrier/staffordshire_bull_terrier_33.jpg",
+          "true_class": "staffordshire_bull_terrier",
+          "pred_class": "american_bulldog",
+          "confidence": 0.968065619468689
+        },
+        {
+          "image_path": "data/test/staffordshire_bull_terrier/staffordshire_bull_terrier_29.jpg",
+          "true_class": "staffordshire_bull_terrier",
+          "pred_class": "american_bulldog",
+          "confidence": 0.9008827209472656
+        },
+        {
+          "image_path": "data/test/staffordshire_bull_terrier/staffordshire_bull_terrier_73.jpg",
+          "true_class": "staffordshire_bull_terrier",
+          "pred_class": "american_bulldog",
+          "confidence": 0.8201261758804321
+        },
+        {
+          "image_path": "data/test/staffordshire_bull_terrier/staffordshire_bull_terrier_45.jpg",
+          "true_class": "staffordshire_bull_terrier",
+          "pred_class": "american_bulldog",
+          "confidence": 0.7562976479530334
+        }
+      ]
+    }
+  ]
+}
